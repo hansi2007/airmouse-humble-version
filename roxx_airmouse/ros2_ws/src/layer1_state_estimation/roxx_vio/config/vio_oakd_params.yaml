@@ -1,0 +1,5 @@
+stereo_vio_node:
+  ros__parameters:
+    max_features: 150
+    fast_threshold: 20
+    enable_imu_prediction: true

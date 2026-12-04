@@ -1,0 +1,5 @@
+std_msgs/Header header
+geometry_msgs/PoseStamped target_pose
+float32 information_gain
+float32 path_cost_m
+uint32 cluster_size

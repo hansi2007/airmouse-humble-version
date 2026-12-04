@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<!-- BehaviorTree.CPP v3.8 (ROS 2 Humble compatible) -->
+<root BTCPP_format="3" main_tree_to_execute="RoxxSarMission">
+  <BehaviorTree ID="RoxxSarMission">
+    <Sequence name="SarMissionSequence">
+      <Action ID="AnchorOriginZeroZeroZero"/>
+      <Action ID="TakeoffToCorridorHeight" altitude_m="1.25"/>
+      <Action ID="ExploreAndDetectSurvivors"/>
+      <Action ID="ReturnToHomeOrigin"/>
+      <Action ID="PrecisionLandOnAruco"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

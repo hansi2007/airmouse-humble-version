@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<!-- BehaviorTree.CPP v3.8 (ROS 2 Humble compatible) -->
+<root BTCPP_format="3" main_tree_to_execute="RecoveryCorridor">
+  <BehaviorTree ID="RecoveryCorridor">
+    <Sequence name="CorridorRecovery">
+      <Action ID="ClearLocalCostmap"/>
+      <Action ID="BackUpInCorridor" distance_m="0.45"/>
+      <Action ID="YawScanForFreePath" angle_rad="1.57"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

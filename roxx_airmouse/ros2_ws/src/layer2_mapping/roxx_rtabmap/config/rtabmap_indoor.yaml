@@ -1,0 +1,7 @@
+rtabmap:
+  ros__parameters:
+    frame_id: "base_link"
+    subscribe_depth: true
+    subscribe_scan: true
+    Grid/CellSize: "0.05"
+    Grid/MaxObstacleHeight: "2.4"

@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<sdf version="1.8">
+  <model name="survivor_mannequin">
+    <static>true</static>
+    <link name="link">
+      <collision name="c"><geometry><box><size>1.7 0.5 0.35</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>1.7 0.5 0.35</size></box></geometry></visual>
+    </link>
+  </model>
+</sdf>

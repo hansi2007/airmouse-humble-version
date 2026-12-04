@@ -1,0 +1,5 @@
+exploration_node:
+  ros__parameters:
+    min_frontier_size: 6
+    cruise_altitude_m: 1.25
+    min_corridor_clearance_m: 0.35

@@ -1,0 +1,5 @@
+gcs_bridge:
+  ros__parameters:
+    local_rf_only: true
+    heartbeat_timeout_s: 3.0
+    max_video_fps: 10

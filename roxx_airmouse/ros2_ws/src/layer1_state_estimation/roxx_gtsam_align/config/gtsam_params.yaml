@@ -1,0 +1,5 @@
+gtsam_pose_graph_node:
+  ros__parameters:
+    relinearize_threshold: 0.05
+    aruco_origin_prior_sigma_m: 0.01
+    loop_closure_sigma_m: 0.05

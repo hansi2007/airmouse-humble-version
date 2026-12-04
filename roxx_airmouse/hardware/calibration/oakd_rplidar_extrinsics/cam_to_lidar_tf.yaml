@@ -1,0 +1,4 @@
+parent_frame: laser_frame
+child_frame: oakd_link
+translation: [0.10, 0.00, -0.07] # TBD-MEASURE via Paper #8 calibration
+rotation_rpy: [0.0, 0.0, 0.0]

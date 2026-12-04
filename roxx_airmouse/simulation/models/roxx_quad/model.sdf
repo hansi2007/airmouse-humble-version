@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<sdf version="1.8">
+  <model name="roxx_quad">
+    <link name="base_link">
+      <inertial><mass>2.4</mass><inertia><ixx>0.04</ixx><iyy>0.04</iyy><izz>0.07</izz></inertia></inertial>
+      <collision name="body_col"><geometry><cylinder><radius>0.28</radius><length>0.16</length></cylinder></geometry></collision>
+      <visual name="body_vis"><geometry><box><size>0.42 0.42 0.14</size></box></geometry></visual>
+    </link>
+  </model>
+</sdf>

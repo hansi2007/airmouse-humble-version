@@ -1,0 +1,6 @@
+int32 aruco_marker_id
+bool force_reanchor
+---
+bool anchored
+geometry_msgs/PoseStamped world_origin_pose
+string message

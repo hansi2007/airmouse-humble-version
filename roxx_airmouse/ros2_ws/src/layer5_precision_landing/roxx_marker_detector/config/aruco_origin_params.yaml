@@ -1,0 +1,8 @@
+aruco_origin_anchor:
+  ros__parameters:
+    dictionary: "DICT_4X4_50"
+    outer_marker_id: 0
+    outer_size_m: 0.45
+    inner_marker_id: 1
+    inner_size_m: 0.12
+    origin_xyz: [0.0, 0.0, 0.0]

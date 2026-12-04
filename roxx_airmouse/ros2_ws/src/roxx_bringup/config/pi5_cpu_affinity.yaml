@@ -1,0 +1,5 @@
+pi5_affinity:
+  core0_drivers_watchdog: [roxx_oakd_driver, roxx_rplidar_driver, roxx_arducopter_bridge, roxx_watchdog_rs]
+  core1_state_est: [roxx_vio, roxx_gtsam_align, roxx_state_fusion]
+  core2_slam_xy: [roxx_cartographer, roxx_rtabmap, roxx_survivor_detector]
+  core3_planning_gcs: [nav2_planner, nav2_controller, roxx_frontier_planner, roxx_mission_manager, roxx_gcs_bridge]

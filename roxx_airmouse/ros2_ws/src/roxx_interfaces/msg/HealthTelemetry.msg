@@ -1,0 +1,11 @@
+std_msgs/Header header
+string mission_state
+float32 battery_voltage
+float32 battery_remaining_pct
+float32 pi5_cpu_pct
+float32 pi5_temp_c
+bool vio_healthy
+bool lidar_healthy
+bool oakd_healthy
+bool fcu_connected
+bool rc_override_active

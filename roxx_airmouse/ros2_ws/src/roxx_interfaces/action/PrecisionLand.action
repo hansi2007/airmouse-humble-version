@@ -1,0 +1,10 @@
+int32 target_marker_id
+float32 max_descent_vel_mps
+---
+bool landed
+float64 final_error_m
+string message
+---
+string landing_phase
+float64 lateral_error_m
+float64 altitude_m

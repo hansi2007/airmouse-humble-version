@@ -1,0 +1,15 @@
+cmake_minimum_required(VERSION 3.8)
+project(roxx_nav2_config)
+set(CMAKE_CXX_STANDARD 17)
+find_package(ament_cmake REQUIRED)
+find_package(rclcpp REQUIRED)
+find_package(nav2_core REQUIRED)
+find_package(nav2_costmap_2d REQUIRED)
+find_package(pluginlib REQUIRED)
+
+add_library(corridor_astar_plugin SHARED src/corridor_astar_plugin.cpp)
+ament_target_dependencies(corridor_astar_plugin rclcpp nav2_core nav2_costmap_2d pluginlib)
+
+install(TARGETS corridor_astar_plugin DESTINATION lib)
+install(DIRECTORY config DESTINATION share/${PROJECT_NAME})
+ament_package()

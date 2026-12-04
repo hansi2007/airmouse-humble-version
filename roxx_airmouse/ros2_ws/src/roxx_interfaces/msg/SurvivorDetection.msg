@@ -1,0 +1,9 @@
+std_msgs/Header header
+uint32 track_id
+string class_name
+float32 confidence
+float32 bbox_x_min
+float32 bbox_y_min
+float32 bbox_x_max
+float32 bbox_y_max
+float32 depth_m

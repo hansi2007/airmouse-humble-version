@@ -1,0 +1,15 @@
+cmake_minimum_required(VERSION 3.8)
+project(roxx_gcs_bridge)
+set(CMAKE_CXX_STANDARD 17)
+find_package(ament_cmake REQUIRED)
+find_package(rclcpp REQUIRED)
+find_package(nav_msgs REQUIRED)
+find_package(roxx_interfaces REQUIRED)
+
+add_executable(gcs_bridge_node src/gcs_bridge_node.cpp)
+ament_target_dependencies(gcs_bridge_node rclcpp nav_msgs roxx_interfaces)
+
+install(TARGETS gcs_bridge_node DESTINATION lib/${PROJECT_NAME})
+install(PROGRAMS scripts/video_stream_pub.py DESTINATION lib/${PROJECT_NAME})
+install(DIRECTORY config DESTINATION share/${PROJECT_NAME})
+ament_package()

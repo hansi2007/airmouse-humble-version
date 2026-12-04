@@ -1,0 +1,10 @@
+subsystem,part,interface,mass_g,status
+Compute,Raspberry Pi 5 (8GB) + Active Cooler,USB3/UART/I2C/CSI2,TBD-MEASURE,LOCKED
+Autopilot,ArduCopter FCU (IMU + EKF3),UART MAVLink,TBD-MEASURE,LOCKED
+Vision,Luxonis OAK-D Lite (Myriad X VPU),USB 3.0,TBD-MEASURE,LOCKED
+LiDAR,Slamtec RPLIDAR A1,UART-USB,TBD-MEASURE,LOCKED
+AuxNav,Optical Flow + ToF Sensor,I2C/UART,TBD-MEASURE,LOCKED
+LandingCam,Raspberry Pi Camera Module (Downward),CSI-2,TBD-MEASURE,LOCKED
+Telemetry,Local RF GCS Link (No Internet/Cloud),UART/RF,TBD-MEASURE,LOCKED
+Safety,Independent RC Receiver (Direct FCU E-Stop),SBUS/CRSF,TBD-MEASURE,LOCKED
+Airframe,Custom Carbon Frame + Full Prop Guards,<=10kg AUW,TBD-MEASURE,LOCKED

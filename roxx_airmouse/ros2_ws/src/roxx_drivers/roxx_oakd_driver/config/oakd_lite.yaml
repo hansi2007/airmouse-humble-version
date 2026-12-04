@@ -1,0 +1,7 @@
+oakd_pipeline_node:
+  ros__parameters:
+    rgb_width: 640
+    rgb_height: 480
+    stereo_subpixel: true
+    lr_check: true
+    vpu_blob_path: "yolov6n_survivor_shaves6.blob"

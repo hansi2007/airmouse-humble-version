@@ -1,0 +1,31 @@
+<?xml version="1.0" ?>
+<sdf version="1.8">
+  <world name="corridor_1m_maze">
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <light type="directional" name="sun">
+      <pose>7.5 7.5 8 0 0 0</pose>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+    </light>
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision"><geometry><plane><normal>0 0 1</normal><size>20 20</size></plane></geometry></collision>
+        <visual name="visual"><geometry><plane><normal>0 0 1</normal><size>20 20</size></plane></geometry></visual>
+      </link>
+    </model>
+    <!-- 15x15m perimeter boundary walls (8 ft = 2.4384 m height) -->
+    <model name="arena_south_wall">
+      <static>true</static><pose>7.5 0 1.2192 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>15 0.12 2.4384</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>15 0.12 2.4384</size></box></geometry></visual></link>
+    </model>
+    <model name="arena_north_wall">
+      <static>true</static><pose>7.5 15 1.2192 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>15 0.12 2.4384</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>15 0.12 2.4384</size></box></geometry></visual></link>
+    </model>
+  </world>
+</sdf>

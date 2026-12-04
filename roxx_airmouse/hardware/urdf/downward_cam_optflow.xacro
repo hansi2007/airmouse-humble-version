@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:property name="downward_cam_offset_x" value="-0.04"/>
+  <xacro:property name="downward_cam_offset_z" value="-0.05"/>
+  <xacro:property name="optflow_offset_z" value="-0.04"/>
+</robot>

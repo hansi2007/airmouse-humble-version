@@ -1,0 +1,7 @@
+ekf_filter_node:
+  ros__parameters:
+    frequency: 50.0
+    two_d_mode: false
+    odom0: /vio/odom
+    odom1: /optflow/odom
+    odom2: /lidar_odom/odom

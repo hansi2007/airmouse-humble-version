@@ -1,0 +1,12 @@
+/**:
+  ros__parameters:
+    world_frame: "world"
+    map_frame: "map"
+    odom_frame: "odom"
+    base_frame: "base_link"
+    aruco_origin_x: 0.0
+    aruco_origin_y: 0.0
+    aruco_origin_z: 0.0
+    arena_width_m: 15.0
+    arena_length_m: 15.0
+    ceiling_height_m: 2.4384  # 8 ft net ceiling

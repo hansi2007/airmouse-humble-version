@@ -1,0 +1,7 @@
+std_msgs/Header header
+int32 marker_id
+bool locked
+geometry_msgs/PoseStamped pose_in_world
+float64 lateral_error_x_m
+float64 lateral_error_y_m
+float64 height_above_pad_m

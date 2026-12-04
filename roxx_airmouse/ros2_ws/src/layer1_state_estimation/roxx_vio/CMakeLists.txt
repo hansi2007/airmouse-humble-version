@@ -1,0 +1,15 @@
+cmake_minimum_required(VERSION 3.8)
+project(roxx_vio)
+set(CMAKE_CXX_STANDARD 17)
+find_package(ament_cmake REQUIRED)
+find_package(rclcpp REQUIRED)
+find_package(sensor_msgs REQUIRED)
+find_package(nav_msgs REQUIRED)
+
+include_directories(include)
+add_executable(stereo_vio_node src/stereo_vio_node.cpp src/imu_feature_predictor.cpp)
+ament_target_dependencies(stereo_vio_node rclcpp sensor_msgs nav_msgs)
+
+install(TARGETS stereo_vio_node DESTINATION lib/${PROJECT_NAME})
+install(DIRECTORY config DESTINATION share/${PROJECT_NAME})
+ament_package()

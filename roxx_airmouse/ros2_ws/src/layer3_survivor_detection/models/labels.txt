@@ -1,0 +1,2 @@
+person
+survivor_mannequin

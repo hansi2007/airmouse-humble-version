@@ -1,0 +1,10 @@
+float32 max_duration_sec
+float32 min_battery_pct
+---
+bool completed
+uint8 survivors_found
+string stop_reason
+---
+string active_phase
+float32 explored_area_m2
+uint8 survivors_found
